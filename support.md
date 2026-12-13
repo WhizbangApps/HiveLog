@@ -27,7 +27,7 @@ title: "Queen Seen: Support"
   <p>Yes. Log the Visit, then open it and change its date to the day you were at the apiary. Its inspections and jobs move with it.</p>
 
   <h3>How is the mite threshold worked out?</h3>
-  <p>Counts are shown as mites per 100 bees. The default threshold is 3 per 100 from an alcohol wash, following the Honey Bee Health Coalition, and you can change it in Settings. Queen Seen only flags hives over your threshold. It does not recommend treatments or doses, so check your local guidance and product labels.</p>
+  <p>The threshold is set as mites per 100 bees. The default is 3 per 100 from an alcohol wash, following the Honey Bee Health Coalition, and you can change it in Settings. Queen Seen only flags hives over your threshold. It does not recommend treatments or doses, so check your local guidance and product labels.</p>
 
   <h3>What's in the CSV export?</h3>
   <p>A zip of CSV files covering your apiaries, hives, queens, colony events, Visits, inspections and actions, so you can open your records in a spreadsheet or keep a backup.</p>

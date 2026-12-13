@@ -30,7 +30,7 @@ title: "Queen Seen: Beekeeping Log"
       <div class="feature-card">
         <div class="feature-icon">🔬</div>
         <h3>Mite counts</h3>
-        <p>Record alcohol wash or sugar roll counts as mites per 100 bees. Set your own threshold and see which hives are over it. Log treatments, feeding, harvests and supers.</p>
+        <p>Record alcohol wash or sugar roll counts and keep every hive's mite history. Set your own threshold and see which hives are over it. Log treatments, feeding, harvests and supers.</p>
       </div>
       <div class="feature-card">
         <div class="feature-icon">👑</div>
